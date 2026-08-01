@@ -106,6 +106,12 @@ window.DB = {
         ]
       }
     ],
-    links: "GitHub: MilkyWayBarCrawl/milkywaybarcrawl.github.io"
+    credits: {
+      thanks: "A huge thanks to Varkorax and the Milky Way Bar Crawl team for curating and maintaining this LE trilogy modlist — and to every mod author whose work makes this run possible. The guide wouldn't be half as much fun without them.",
+      links: [
+        { text: "Milky Way Bar Crawl — official site", href: "https://milkywaybarcrawl.github.io/" },
+        { text: "GitHub — MilkyWayBarCrawl", href: "https://github.com/MilkyWayBarCrawl" }
+      ]
+    }
   }
 };

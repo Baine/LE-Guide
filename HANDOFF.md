@@ -28,7 +28,7 @@ Every data file repeats this in its header comment. It is the north star for all
 - Core squad: **Liara + Tali** (ME1); later games keep Liara/Tali where applicable. ME3's "delete everything" build is Garrus + N7 Typhoon, but the run plan is still Liara + Tali.
 - Romance: **Tali** (ME2/ME3); **Liara** in ME1, with Tali's loyalty intact for ME2 import
 - Import chain: **same character ME1 → ME2 → ME3**
-- Modlist: **Milky Way Bar Crawl (MWBC)** for LE1; Pinnacle Station DLC restored; full achievements
+- Modlist: **Milky Way Bar Crawl (MWBC)** installed for all three games (LE1–LE3); Pinnacle Station DLC restored; full achievements
 - ME3: **Destroy** ending assumed (Shepard survives / highest EMS)
 
 ## 3. File inventory and responsibilities

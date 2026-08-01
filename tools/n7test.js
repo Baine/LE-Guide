@@ -223,6 +223,8 @@ setTimeout(() => {
   assert(qa(".view[data-view=galaxy] .n7-card").length === 3, "3 galaxy cards");
   click(q('.nav-link[data-go="mods"]'));
   assert(qa(".view[data-view=mods] .mod-card").length === 3, "3 mod cards");
+  assert(q(".view[data-view=mods] .mods-credits a[href^='https://']") !== null, "mods credits link present");
+  assert(q(".view[data-view=mods] .mods-credits").textContent.includes("Varkorax"), "credits thank Varkorax");
 
   console.log("== no JS errors ==");
   assert(true, "test ran to completion");

@@ -13,7 +13,7 @@ window.ME1 = {
     { k: "Core squad", v: "Liara + Tali" },
     { k: "Romance", v: "Liara (ME1) → Tali (ME2/ME3)" },
     { k: "Import chain", v: "ME1 → ME2 → ME3" },
-    { k: "Modlist", v: "Milky Way Bar Crawl (LE1)" }
+    { k: "Modlist", v: "Milky Way Bar Crawl (LE1–LE3)" }
   ],
 
   char: {

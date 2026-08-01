@@ -528,7 +528,10 @@
       '<div class="page-head"><span class="kicker">Modlist</span><h2>Mod Notes — Milky Way Bar Crawl</h2>' +
       "<p>" + esc(DB.mods.intro) + "</p></div>" +
       '<div class="n7-grid">' + cards + "</div>" +
-      '<div class="panel"><p class="sub">' + esc(DB.mods.links) + "</p></div>"
+      '<div class="panel mods-credits"><p class="sub">' + esc(DB.mods.credits.thanks) + "</p>" +
+      '<p class="sub">' + DB.mods.credits.links.map(function (l) {
+        return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.text) + "</a>";
+      }).join(" · ") + "</p></div>"
     );
   }
 
