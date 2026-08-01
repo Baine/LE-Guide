@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N7 Commander Companion</title>
+<meta name="description" content="Offline Mass Effect Legendary Edition trilogy companion — N7 Codex.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="n7-bg" aria-hidden="true"></div>
+
+<div id="app" class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">N7</div>
+      <div class="brand-text">
+        <span class="brand-title">Commander Companion</span>
+        <span class="brand-sub">Alliance Tactical Codex</span>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav">
+      <a class="nav-link" href="#" data-go="dashboard"><span class="nav-ico">⌂</span>Dashboard</a>
+
+      <div class="nav-group">
+        <button class="nav-head" data-navgroup="me1" type="button"><span class="nav-ico">▸</span>Mass Effect 1</button>
+        <div class="nav-sub">
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-char">Character Creation</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-skills">Skill Planner</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-squads">Squad Builds</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-equip">Equipment Guide</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-order">Mission Order</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-side">Side Quests</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-dlc">Pinnacle &amp; BDTS</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-romance">Romance &amp; Morality</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-ach">Achievements</a>
+          <a class="nav-sublink" href="#" data-go="me1" data-acc="me1-import">Import Checklist</a>
+        </div>
+      </div>
+
+      <div class="nav-group">
+        <button class="nav-head" data-navgroup="me2" type="button"><span class="nav-ico">▸</span>Mass Effect 2</button>
+        <div class="nav-sub">
+          <a class="nav-sublink" href="#" data-go="me2" data-acc="me2-char">Character &amp; Bonus</a>
+          <a class="nav-sublink" href="#" data-go="me2" data-acc="me2-order">Recruit &amp; Mission Order</a>
+          <a class="nav-sublink" href="#" data-go="me2" data-acc="me2-suicide">Suicide Mission Plan</a>
+          <a class="nav-sublink" href="#" data-go="me2" data-acc="me2-equip">Equipment</a>
+          <a class="nav-sublink" href="#" data-go="me2" data-acc="me2-romance">Tali Romance</a>
+          <a class="nav-sublink" href="#" data-go="me2" data-acc="me2-ach">Achievements</a>
+          <a class="nav-sublink" href="#" data-go="me2" data-acc="me2-import">Import Checklist</a>
+        </div>
+      </div>
+
+      <div class="nav-group">
+        <button class="nav-head" data-navgroup="me3" type="button"><span class="nav-ico">▸</span>Mass Effect 3</button>
+        <div class="nav-sub">
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-char">Character &amp; Bonus</a>
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-order">Priority Mission Order</a>
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-rannoch">Rannoch Peace</a>
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-war">War Assets</a>
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-equip">Equipment</a>
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-romance">Tali Romance</a>
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-ach">Achievements</a>
+          <a class="nav-sublink" href="#" data-go="me3" data-acc="me3-endings">Endings</a>
+        </div>
+      </div>
+
+      <a class="nav-link" href="#" data-go="galaxy"><span class="nav-ico">◉</span>Galaxy Map</a>
+      <a class="nav-link" href="#" data-go="equipment"><span class="nav-ico">⚔</span>Equipment Database</a>
+      <a class="nav-link" href="#" data-go="enemies"><span class="nav-ico">☠</span>Enemy Database</a>
+      <a class="nav-link" href="#" data-go="mods"><span class="nav-ico">⚙</span>Mod Notes (MWBC)</a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <button class="nav-link" id="btn-reset" type="button"><span class="nav-ico">↺</span>Reset progress</button>
+      <span class="offline-badge">● Offline</span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-title">
+        <h1>N7 Commander Companion</h1>
+        <span class="topbar-sub">Mass Effect Legendary Edition · Insanity · 100% Paragon · Tali</span>
+      </div>
+      <div class="searchbox" id="searchbox">
+        <input id="search-input" type="text" placeholder="Search codex…  e.g. HMWA X, Tali, Rannoch, Krogan" autocomplete="off">
+        <div class="search-results" id="search-results"></div>
+      </div>
+    </header>
+
+    <main class="content" id="content">
+      <section class="view" data-view="dashboard"></section>
+      <section class="view" data-view="me1"></section>
+      <section class="view" data-view="me2"></section>
+      <section class="view" data-view="me3"></section>
+      <section class="view" data-view="galaxy"></section>
+      <section class="view" data-view="equipment"></section>
+      <section class="view" data-view="enemies"></section>
+      <section class="view" data-view="mods"></section>
+    </main>
+
+    <footer class="footer">
+      <span>N7 Commander Companion — a fan-made offline codex for Mass Effect Legendary Edition.</span>
+      <span>Mass Effect © BioWare / EA. Data compiled from community guides &amp; the Milky Way Bar Crawl modlist. Not affiliated with BioWare.</span>
+    </footer>
+  </div>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/data-me1.js"></script>
+<script src="js/data-me2.js"></script>
+<script src="js/data-me3.js"></script>
+<script src="js/data-db.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

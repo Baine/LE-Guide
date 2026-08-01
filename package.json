@@ -1,0 +1,12 @@
+{
+  "name": "le-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "N7 Commander Companion — offline ME:LE trilogy codex (static site). Dev dependency: jsdom for the smoke-test harness in tools/n7test.js.",
+  "scripts": {
+    "test": "node tools/n7test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^30.0.1"
+  }
+}
